@@ -1,4 +1,4 @@
-Currently only maven is supported, Gradle will come shortly. Here is the maven import for your pom.xml file.
+You can use Gradle or Maven to add NCP as a dependency. Here is the maven import for your pom.xml file.
 
 ```xml
     <repositories>
@@ -16,4 +16,14 @@ Currently only maven is supported, Gradle will come shortly. Here is the maven i
             <scope>provided</scope>
         </dependency>
     </dependencies>
+```
+
+Here is the import for your build.gradle file
+```gradle
+	repositories {
+		maven { url 'https://jitpack.io' }
+	}
+	dependencies {
+	        implementation 'com.github.VerduzcoTristan:NoCraftPlus:v2.0.5'
+	}
 ```
