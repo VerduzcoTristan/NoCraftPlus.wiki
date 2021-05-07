@@ -3,6 +3,7 @@ There is only currently one event in the NCP API, that event is the [BlockedCraf
 @EventHandler
 public void onBlockedCraft(BlockedCraftingEvent event)
 {
+    PrepareItemCraftEvent craftEvent = event.getCraftEvent()
     //do stuff
 }
 ```
