@@ -26,3 +26,4 @@ ncp.addRemove(String material)
 ```java
 ncp.isAllDisabled()
 ```
+Lots more to come!
