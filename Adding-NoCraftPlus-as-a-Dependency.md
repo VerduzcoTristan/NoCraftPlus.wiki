@@ -12,7 +12,7 @@ You can use Gradle or Maven to add NCP as a dependency. Here is the maven import
         <dependency>
             <groupId>com.github.VerduzcoTristan</groupId>
             <artifactId>NoCraftPlus</artifactId>
-            <version>v2.0.5</version>
+            <version>v2.1.0</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
@@ -24,6 +24,6 @@ Here is the import for your build.gradle file
 		maven { url 'https://jitpack.io' }
 	}
 	dependencies {
-	        implementation 'com.github.VerduzcoTristan:NoCraftPlus:v2.0.5'
+	        implementation 'com.github.VerduzcoTristan:NoCraftPlus:v2.1.0'
 	}
 ```
