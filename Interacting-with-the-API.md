@@ -22,8 +22,8 @@ ncp.addFilter(String material)
 ncp.addRemove(String material)
 ```
 
-### [Check if all crafting is disabled](https://github.com/VerduzcoTristan/NoCraftPlus/blob/bf59ecc5cd305e29fe4f98504b99bb85700e5d96/src/main/java/net/corruptmc/nocraftplus/NoCraftPlugin.java#L177)
+### [Check if an item is disabled](https://github.com/VerduzcoTristan/NoCraftPlus/blob/ca2cd64a22cc5d71ac2e2932ec3d8e8b18d4725f/src/main/java/net/corruptmc/nocraftplus/NoCraftPlugin.java#L185)
 ```java
-ncp.isAllDisabled()
+ncp.isBlocked(Material material)
 ```
 Lots more to come!
