@@ -5,6 +5,8 @@ Manipulating crafting filters is very simple. Here are some examples:
 NoCraftPlugin ncp = NoCraftPlugin.getNoCraftPlusPlugin();
 ```
 
+_You can also use the bukkit api_
+
 
 ### [Get a list of all current filters](https://github.com/VerduzcoTristan/NoCraftPlus/blob/bf59ecc5cd305e29fe4f98504b99bb85700e5d96/src/main/java/net/corruptmc/nocraftplus/NoCraftPlugin.java#L152)
 ```java
