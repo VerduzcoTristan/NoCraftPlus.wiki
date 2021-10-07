@@ -1,7 +1,7 @@
 # Installation
 Plugin installation is extremely simple, just drag the jar file into your plugins folder and run the server to generate the configuration files.
 
-This plugin requires a minimum of Java 8
+This plugin requires a minimum of Java 16
 
 # Setup
 The config.yml file contains all of the plugin settings and the lang.yml file contains all of the plugin messages.
