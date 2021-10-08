@@ -4,7 +4,9 @@ Plugin installation is extremely simple, just drag the jar file into your plugin
 This plugin requires a minimum of Java 16
 
 # Setup
-The config.yml file contains all of the plugin settings and the lang.yml file contains all of the plugin messages.
+The config.yml file contains all of the plugin settings and the lang.yml file contains all of the plugin messages. 
+
+_To disable all, turn off the blacklist and set "disabled items: []"_
 
 ## config.yml
 
