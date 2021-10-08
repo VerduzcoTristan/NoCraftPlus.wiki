@@ -11,11 +11,12 @@ The config.yml file contains all of the plugin settings and the lang.yml file co
 ```yaml
 #Material names can be found here:
 #https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+#CaSe SeNsItIvE
 disabled_items:
   - HOPPER
   - TNT
-#Use this to disable all recipes
-disable_all: false
+#Enable blacklist mode (false = whitelist)
+blacklist: true
 #Send a message when a player attempts to craft a blocked item
 enable_alert: true
 #Whether or not you want the plugin to
@@ -25,7 +26,7 @@ check_for_updates: true
 #Please consider leaving this true!
 enable_metrics: true
 #Do not change
-config_version: 6
+config_version: 7
 ```
 
 ## lang.yml
