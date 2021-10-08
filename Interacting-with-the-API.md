@@ -28,4 +28,3 @@ ncp.addRemove(String material)
 ```java
 ncp.isBlocked(Material material)
 ```
-Lots more to come!
