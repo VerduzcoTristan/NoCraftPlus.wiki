@@ -3,6 +3,7 @@
 /ncp help # Plugin help
 /ncp add # Add filter
 /ncp remove # Remove filter
+/ncp toggle # Toggle blacklist mode
 /ncp list # List all current filters
 /ncp reload # Reload all files
 ```
